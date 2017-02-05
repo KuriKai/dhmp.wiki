@@ -10,8 +10,6 @@ Latest version NA
 
 [Doomsday Engine] NA
 
-Latest version 20161017
-
 
 ## Installation
 [Installation](https://github.com/KuriKai/DHMP/wiki/Installation)
