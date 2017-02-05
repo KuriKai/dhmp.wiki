@@ -8,7 +8,7 @@ If anyone would like to contribute fixed textures or new textures, feel free che
 ## Download
 Latest version NA
 
-[Doomsday Engine](https://mega.co.nz/#!w452BSRa!HZ7lP29K9PuT3FWglNQn5F6XRB-21qmohkXKNWLLGK8)
+[Doomsday Engine] NA
 
 Latest version 20161017
 
