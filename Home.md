@@ -10,9 +10,14 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 ![cc by-nc-sa](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)
 
 ## Download
-Latest version NA
+Latest version 20170401
 
-[Doomsday Engine] NA
+[Doomsday Engine] 
+There are two versions of the pack
+Medium Resolution textures
+[DOWNLOAD](https://mega.nz/#!AgJHwZAA!mgy7j0rm-ThAN8x0xDMKLXfJh3g4GicLvTvpTRJQQuo)
+Low Resolution Textures
+[DOWNLOAD](https://mega.nz/#!d1owXYJa!5qz9q2CmUOTbOSCx9KHCOG7JJFZY1miH75NpJ5ci6tE)
 
 
 ## Installation
