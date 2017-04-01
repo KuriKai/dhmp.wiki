@@ -27,4 +27,4 @@ There are two versions of the pack
 
 
 ## Installation
-[Installation](https://github.com/KuriKai/DHMP/wiki/Installation)
+[Installation Instructions](https://github.com/KuriKai/DHMP/wiki/Installation)
