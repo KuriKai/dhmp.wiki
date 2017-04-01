@@ -1,9 +1,11 @@
 
-Welcome to the Doom High-res Model Project homepage
+# Welcome to the Doom High-res Model Project homepage
 
+If anyone would like to contribute fixed Models or new Models, feel free check out the [README](https://github.com/KuriKai/DHMP/blob/master/README.md)
+Feel free to report bugs here [Issues](https://github.com/KuriKai/dhmp/issues)
 
-If anyone would like to contribute fixed textures or new textures, feel free check out the [README](https://github.com/KuriKai/DHMP/blob/master/README.md)
-
+The aim of this project is to create models that are improved yet still faithful to the sprites:
+All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 ## Download
 Latest version NA
