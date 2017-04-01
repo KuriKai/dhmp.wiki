@@ -16,13 +16,11 @@ Latest version 20170401
 There are two versions of the pack
 
 
-### Medium Resolution textures
-
+**Medium Resolution textures**
 [DOWNLOAD](https://mega.nz/#!AgJHwZAA!mgy7j0rm-ThAN8x0xDMKLXfJh3g4GicLvTvpTRJQQuo)
 
 
-### Low Resolution Textures
-
+**Low Resolution Textures**
 [DOWNLOAD](https://mega.nz/#!d1owXYJa!5qz9q2CmUOTbOSCx9KHCOG7JJFZY1miH75NpJ5ci6tE)
 
 
