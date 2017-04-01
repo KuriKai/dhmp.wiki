@@ -17,11 +17,11 @@ There are two versions of the pack
 
 
 **Medium Resolution textures**
-[Download](https://mega.nz/#!AgJHwZAA!mgy7j0rm-ThAN8x0xDMKLXfJh3g4GicLvTvpTRJQQuo)
+[Download](https://mega.nz/#!d1wW0YwD!QROyRlMHswWbN86hw1HimFyLc3jCkgHY4to6Lci9aeY)
 
 
 **Low Resolution Textures**
-[Download](https://mega.nz/#!d1owXYJa!5qz9q2CmUOTbOSCx9KHCOG7JJFZY1miH75NpJ5ci6tE)
+[Download](https://mega.nz/#!AxQAjZAQ!JNwlOshdOB7c4ua6303clf1GEQ5rbi_IeUePOhC_-ng)
 
 
 ## Installation
