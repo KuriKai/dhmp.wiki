@@ -4,12 +4,15 @@
 
 ### Option A
 
-    Extract Your chosen zipped DHMP version into doomsday runtime folder
+    Extract Your chosen zipped DHMP version into doomsday's "runtime" folder
+    Windows = %AppData%\Local\Deng Team\Doomsday Engine\
+    Mac OS X = ~/Library/Application Support/Doomsday Engine/
+    Linux = ~/.doomsday/
 
 ### Option B
 
     Place in your addons folder
-    In Doomsday tell Doomsday where your addon folder is
+    In Doomsday tell Doomsday where your addon folder is (Start doomsday, bring up doomsday's taskbar by pressing "escape", Click "settings"(the cog icon), Click "Data Files".
 
 ### Then Start doomsday
 Select any addons that you want to load from the DHMP addon while in the doomsday game menu, then start your game and enjoy.
