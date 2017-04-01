@@ -11,7 +11,7 @@
 
 ### Option B
 
-    Place in your addons folder
+    Extract Your chosen zipped DHMP version into your own chosen folder
     In Doomsday tell Doomsday where your addon folder is:
      Start doomsday, bring up doomsday's taskbar by pressing "escape",
      Click "settings"(the cog icon), Click "Data Files".
