@@ -12,6 +12,9 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 ## Download
 Latest version 20170401
 
+## Issues/bugs
+[Report bugs / issues here](https://github.com/KuriKai/dhmp/issues)
+
 [Doomsday Engine] 
 There are two versions of the pack
 
