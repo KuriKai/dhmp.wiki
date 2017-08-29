@@ -18,10 +18,12 @@ There are two versions of the pack
 
 **Medium Resolution textures**
 [Download](https://mega.nz/#!d1wW0YwD!QROyRlMHswWbN86hw1HimFyLc3jCkgHY4to6Lci9aeY)
+If you need to paste the decryption key to download: "QROyRlMHswWbN86hw1HimFyLc3jCkgHY4to6Lci9aeY"
 
 
 **Low Resolution Textures**
 [Download](https://mega.nz/#!AxQAjZAQ!JNwlOshdOB7c4ua6303clf1GEQ5rbi_IeUePOhC_-ng)
+If you need to paste the decryption key to download: "JNwlOshdOB7c4ua6303clf1GEQ5rbi_IeUePOhC_-ng"
 
 
 ## Installation
