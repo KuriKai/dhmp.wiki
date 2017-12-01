@@ -10,23 +10,23 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 ![cc by-nc-sa](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)
 
 ## Download
-Latest version 20171130
+Latest version 20171201
 
 [Doomsday Engine] 
 There are two versions of the pack
 
 
 **Medium Resolution textures**
-[Download](https://mega.nz/#!N0om3TCA!ojL8bO0Ob98Qg4syW52lPHe7usUENeKlLCllRf1gLis)
+[Download](https://mega.nz/#!4kB3VZxR!g7vIi94-ZSYuMk9YEogGcNg1LjOqwG_pY2BiU9bHow8)
 
-_If you need to paste the decryption key to download: ojL8bO0Ob98Qg4syW52lPHe7usUENeKlLCllRf1gLis
+_If you need to paste the decryption key to download: g7vIi94-ZSYuMk9YEogGcNg1LjOqwG_pY2BiU9bHow8
 
 
 
 **Low Resolution Textures**
-[Download](https://mega.nz/#!k1oHxKzS!0DnWAbHT689BIPUmOfj3nGTk9rl2gFZ8YQYBOYJ16mA)
+[Download](https://mega.nz/#!p9B3FJiK!9-2a0N4mEcjbkDeuZETvqUHG3Zhbc9lwTB68jYvvIko)
 
-_If you need to paste the decryption key to download: 0DnWAbHT689BIPUmOfj3nGTk9rl2gFZ8YQYBOYJ16mA
+_If you need to paste the decryption key to download: 9-2a0N4mEcjbkDeuZETvqUHG3Zhbc9lwTB68jYvvIko
 
 
 ## Installation
