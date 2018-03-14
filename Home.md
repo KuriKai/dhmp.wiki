@@ -21,7 +21,7 @@ There are two versions of the pack
 _If you need to paste the decryption key to download: r6bqQxpERJyjm-Zkh1zKu91SRiQDipSRPtR-V8RrehM
 
 
-**Low Resolution Textures**
+**Low Resolution Texture version**
 [Download](https://mega.nz/#!0hInRYKQ!2jHury-B7qIgTXpPxsCsT4B-rcxS95JVQzjkf4WYs50)
 
 _If you need to paste the decryption key to download: 2jHury-B7qIgTXpPxsCsT4B-rcxS95JVQzjkf4WYs50
