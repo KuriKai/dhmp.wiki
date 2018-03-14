@@ -10,11 +10,8 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 ![cc by-nc-sa](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)
 
 ## Download
-**Latest version 20180311**
-
 [Doomsday Engine] 
-There are two versions of the pack
-
+**Latest version 20180311**
 
 [Download](https://mega.nz/#!spgARB4K!r6bqQxpERJyjm-Zkh1zKu91SRiQDipSRPtR-V8RrehM)
 
