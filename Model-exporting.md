@@ -38,7 +38,7 @@ choose what scale to export the model as (somewhere around 0.10 will do for the 
 
 click "Armature" then shift click "Mesh"
 
-tick "apply transformation"
+tick "apply transform"
 
 ### Export options Armature
 
