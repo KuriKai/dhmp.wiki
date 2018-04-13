@@ -24,3 +24,24 @@ This makes the mesh easier to reference in the .dei file
 
 hold down shift and left click on each item you want
 
+
+![export fbx](https://i.imgur.com/9R3BlYp.png)
+
+go file > export > fbx
+
+### Export options Main
+![export fbx main](https://i.imgur.com/Z509a10.png)
+
+tick "selected objects"
+
+choose what scale to export the model as (somewhere around 0.10 will do for the first export) adjust on later exports
+
+click "Armature" then shift click "Mesh"
+
+tick "apply transformation"
+
+### Export options Armature
+
+![export fbx armature](https://i.imgur.com/QmfMHR4.png)
+
+**untick** "add leaf bones"
