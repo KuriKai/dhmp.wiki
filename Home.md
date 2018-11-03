@@ -14,16 +14,16 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 
 **Latest version 20181104**
 
-[Download](https://mega.nz/#!cpYzGSCK!1d9l-qEKQX2plYMXmJsmE3VaK9ic013dD0j9b4G7TUQ)
+[Download](https://mega.nz/#!15BxySrS!08WCkM-_eaO4QYEgUXg7WOChMN4Rid1XVO3bwapgYTU)
 
-_If you need to paste the decryption key to download: 1d9l-qEKQX2plYMXmJsmE3VaK9ic013dD0j9b4G7TUQ
+_If you need to paste the decryption key to download: 08WCkM-_eaO4QYEgUXg7WOChMN4Rid1XVO3bwapgYTU
 
 
 **Low Resolution Texture version**
 
-[Download](https://mega.nz/#!lkZRhKTL!cahU1aAvZuunjmXDqyBng-WsjiaZ5Df-Hh5VQaHtitA)
+[Download](https://mega.nz/#!kxBBjKjA!KipIlC27yHIleCqM-6GlXhXLJ7xQXvNhG1j5CucNs2I)
 
-_If you need to paste the decryption key to download: cahU1aAvZuunjmXDqyBng-WsjiaZ5Df-Hh5VQaHtitA
+_If you need to paste the decryption key to download: KipIlC27yHIleCqM-6GlXhXLJ7xQXvNhG1j5CucNs2I
 
 
 ## Installation
