@@ -10,7 +10,7 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 ![cc by-nc-sa](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)
 
 ## Download
-[Doomsday Engine] 
+[**Doomsday Engine**] (2.1 or newer)
 
 **Latest version 20181206**
 
@@ -25,6 +25,7 @@ _If you need to paste the decryption key to download: 4zZsxyFxMix-McLue6bLzYr8Rv
 
 _If you need to paste the decryption key to download: U5ehhmocz5BGxvy54HBjY9zSFZcawfIgAF0me7cvhyA
 
+[**Gzdoom**] (engine not yet capable)
 
 ## Installation
 [Installation Instructions](https://github.com/KuriKai/DHMP/wiki/Installation)
