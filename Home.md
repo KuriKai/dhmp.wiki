@@ -16,14 +16,14 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 
 [Download](https://mega.nz/#!klplFSLS!caeeOrGuik4tk9__2Ee7QFekFAEw1oWCFlHkU4mCHMU)
 
-_If you need to paste the decryption key to download: caeeOrGuik4tk9__2Ee7QFekFAEw1oWCFlHkU4mCHMU
+_*If you need to paste the decryption key to download: caeeOrGuik4tk9__2Ee7QFekFAEw1oWCFlHkU4mCHMU
 
 
 **Low Resolution Texture version**
 
 [Download](https://mega.nz/#!lgonUAiI!3lVYf5-sOcrRFtH9H-lEr5HI8VQm1lw-0TR0QmIrx9s)
 
-_If you need to paste the decryption key to download: 3lVYf5-sOcrRFtH9H-lEr5HI8VQm1lw-0TR0QmIrx9s
+_*If you need to paste the decryption key to download: 3lVYf5-sOcrRFtH9H-lEr5HI8VQm1lw-0TR0QmIrx9s
 
 [**Gzdoom**] (engine not yet capable)
 
