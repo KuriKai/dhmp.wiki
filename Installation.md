@@ -1,6 +1,6 @@
 # Doomsday Engine
 
-## Doomsday 2.0 and newer
+## Doomsday 2.1 and newer
 
 ### Option A
 
