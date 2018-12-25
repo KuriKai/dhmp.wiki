@@ -1,4 +1,4 @@
-
+![DHMP_LOGO](https://i.imgur.com/UN1Rcw4.png)
 # Welcome to the Doom High-res Model Project homepage
 
 If anyone would like to contribute fixed Models or new Models, feel free check out the [README](https://github.com/KuriKai/DHMP/blob/master/README.md)
