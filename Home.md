@@ -12,18 +12,18 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 ## Download
 [**Doomsday Engine**] (2.1 or newer)
 
-**Latest version 20181224**
+**Latest version 20181226**
 
-[Download](https://mega.nz/#!klplFSLS!caeeOrGuik4tk9__2Ee7QFekFAEw1oWCFlHkU4mCHMU)
+[Download](https://mega.nz/#!I9ZhAKba!-JWG9pMyAvGv5kcXFW45-tu70QOQTjH8oczGJMOZxhA)
 
-_*If you need to paste the decryption key to download: caeeOrGuik4tk9__2Ee7QFekFAEw1oWCFlHkU4mCHMU_
+_*If you need to paste the decryption key to download: -JWG9pMyAvGv5kcXFW45-tu70QOQTjH8oczGJMOZxhA_
 
 
 **Low Resolution Texture version**
 
-[Download](https://mega.nz/#!lgonUAiI!3lVYf5-sOcrRFtH9H-lEr5HI8VQm1lw-0TR0QmIrx9s)
+[Download](https://mega.nz/#!BwJTUaBQ!oGRXL5p8qcspHScf4lnd83mrLPt8cRrhRWh7C77fEAI)
 
-_*If you need to paste the decryption key to download: 3lVYf5-sOcrRFtH9H-lEr5HI8VQm1lw-0TR0QmIrx9s_
+_*If you need to paste the decryption key to download: oGRXL5p8qcspHScf4lnd83mrLPt8cRrhRWh7C77fEAI_
 
 [**Gzdoom**] (engine not yet capable)
 
