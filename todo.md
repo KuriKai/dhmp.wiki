@@ -1,0 +1,2 @@
+- [ ] shotgun box
+- [x] invisibility sphere
