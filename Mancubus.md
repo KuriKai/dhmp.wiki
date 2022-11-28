@@ -1,1 +1,0 @@
-Low poly, bake and texture
