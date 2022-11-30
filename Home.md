@@ -9,6 +9,9 @@ Aim: The aim of the DHMP is to get faithfully recreated high resolution models t
 All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-nc-sa/4.0/).
 ![cc by-nc-sa](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)
 
+## Installation
+[Installation Instructions](https://github.com/KuriKai/DHMP/wiki/Installation)
+
 ## Download
 [**Doomsday Engine**] (2.1 or newer)
 
@@ -18,7 +21,6 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 
 ** *If you need to paste the decryption key to download: p0XskRD3K_eHt1EsEuKfLGxnbXgj-NxYmV71zJdnHk4*
 
-
 **Low Resolution Texture version**
 
 [Download](https://mega.nz/file/wpoGRSzT#KZoNwS-FDp-6FbY7XRyDXpvve-Q_YLulazB9Q5F32Wg)
@@ -26,9 +28,6 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 ** *If you need to paste the decryption key to download: KZoNwS-FDp-6FbY7XRyDXpvve-Q_YLulazB9Q5F32Wg*
 
 [**Gzdoom**] (engine not yet capable)
-
-## Installation
-[Installation Instructions](https://github.com/KuriKai/DHMP/wiki/Installation)
 
 ## Issues/bugs
 [Report bugs / issues here](https://github.com/KuriKai/dhmp/issues)
