@@ -1,6 +1,7 @@
 # Doomsday Engine
 
 ## Doomsday 2.1 and newer
+Go to https://api.dengine.net/1/builds and download Doomsday version 2.3.2 or newer
 
 ### Option A
 
