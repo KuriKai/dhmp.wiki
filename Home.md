@@ -13,7 +13,7 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 [Installation Instructions](https://github.com/KuriKai/DHMP/wiki/Installation)
 
 ## Download
-[**Doomsday Engine**] (2.1 or newer)
+[**Doomsday Engine**] (2.3.2 or newer)
 
 **Latest version 20211111**
 
