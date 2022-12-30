@@ -29,5 +29,10 @@ All models are under the [Creative Commons Attribution-NonCommercial-ShareAlike 
 
 [**Gzdoom**] (engine not yet capable)
 
+## Screenshots
+
+![caco1](https://raw.githubusercontent.com/KuriKai/dhmp/master/promo/caco1.png)
+![Invis plasma](https://github.com/KuriKai/dhmp/blob/master/promo/invisplasma1.png?raw=true)
+
 ## Issues/bugs
 [Report bugs / issues here](https://github.com/KuriKai/dhmp/issues)
